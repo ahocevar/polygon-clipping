@@ -12,6 +12,6 @@
   "dependencies": {
     "ol": "latest",
     "polygon-clipping": "^0.15.7",
-    "proj4": "^2.15.0"
+    "proj4": "^2.19.10"
   }
 }
