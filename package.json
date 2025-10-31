@@ -1,0 +1,17 @@
+{
+  "name": "polygon-clipping",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.7"
+  },
+  "dependencies": {
+    "ol": "latest",
+    "polygon-clipping": "^0.15.7",
+    "proj4": "^2.15.0"
+  }
+}
